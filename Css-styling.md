@@ -1,3 +1,58 @@
+## Table of Contents for css 
+
+1. [Body Styles](#body-styles)
+   - [Font-family](#font-family)
+   - [Background-color](#background-color)
+   - [Padding](#padding)
+   - [Transition](#transition)
+
+2. [Heading Styles](#heading-styles)
+   - [Text-align](#text-align)
+   - [Color](#color)
+   - [Text-shadow](#text-shadow)
+   - [Font-size](#font-size)
+   - [Margin-bottom](#margin-bottom)
+
+3. [Table Styles](#table-styles)
+   - [Width](#width)
+   - [Border-collapse](#border-collapse)
+   - [Margin-top](#margin-top)
+   - [Box-shadow](#box-shadow)
+   - [Background-color](#background-color)
+   - [Border-radius](#border-radius)
+   - [Overflow](#overflow)
+
+   3.1. [Table Header and Cell Styles](#table-header-and-cell-styles)
+   - [Border](#border)
+   - [Padding](#padding)
+   - [Text-align](#text-align)
+   - [Font-size](#font-size)
+   - [Position](#position)
+
+   3.2. [Table Header Styles](#table-header-styles)
+   - [Background-color](#background-color)
+   - [Font-weight](#font-weight)
+   - [Color](#color)
+   - [Text-transform](#text-transform)
+   - [Cursor](#cursor)
+
+   3.3. [Table Data Cell Styles](#table-data-cell-styles)
+   - [Color](#color)
+
+4. [Animation Styles](#animation-styles)
+   4.1. [Row Animation](#row-animation)
+   - [Opacity](#opacity)
+   - [Transform](#transform)
+   - [Animation](#animation)
+
+   4.2. [Slide-in Keyframes](#slide-in-keyframes)
+   - [To](#to)
+
+   4.3. [Skeleton Loading Animation](#skeleton-loading-animation)
+   - [Background-color](#background-color)
+   - [Animation](#animation)
+
+
 ## Body Styles
 
 css
